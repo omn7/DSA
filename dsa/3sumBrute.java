@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class 3sumBrute{
+class ThreeSumBrute {
 	public List<List<Integer>> threeSum(int[] nums) {
 		int n = nums.length;
 		List<List<Integer>> store = new ArrayList<>();
@@ -21,7 +21,7 @@ public class 3sumBrute{
 	}
 
     public static void main(String[] args) {
-        Solution sol = new Solution();
+        ThreeSumBrute sol = new ThreeSumBrute();
         int[] nums = {-1, 0, 1, 2, -1, -4}; // Example input
         List<List<Integer>> result = sol.threeSum(nums);
         System.out.println("Triplets that sum to zero: " + result);
